@@ -72,5 +72,9 @@
   "overlay_every_sec": 25,
   "bounce": true,
   "thumb_engine": "none",
-  "eleven_voice_id": "S9UjcNYIwfBOtZiDnIQT"
+  "eleven_voice_id": "S9UjcNYIwfBOtZiDnIQT",
+  "popups": false,
+  "hook_pages": false,
+  "intro": false,
+  "outro": false
 }
